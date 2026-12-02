@@ -22,6 +22,14 @@ npm run deploy
 
 This will build the project and deploy it to the `gh-pages` branch.
 
+## Automatic dependency updates
+
+Dependabot checks npm and GitHub Actions weekly. Its PRs, including major updates,
+are squash-merged after a successful build, then deployment is explicitly triggered
+using `GITHUB_TOKEN`. No additional secrets are needed.
+
+Enable squash merging and Dependabot security updates in repository settings.
+
 ## Development
 
 ```bash
