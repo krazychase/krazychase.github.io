@@ -16,7 +16,7 @@ export default class Footer extends Component<FooterProps> {
                   {
                     resumeData.socialLinks && resumeData.socialLinks.map((item)=>{
                       return(
-                        <li><a href={item.url}><i className={"fab fa-" + item.name.toLowerCase()} aria-hidden="true"></i></a></li>
+                        <li key={item.url}><a href={item.url}><i className={"fab fa-" + item.name.toLowerCase()} aria-hidden="true"></i></a></li>
                       )
                     })
                   }

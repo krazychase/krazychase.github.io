@@ -41,7 +41,7 @@ export default class Header extends Component<HeaderProps> {
                             {
                                 resumeData.socialLinks && resumeData.socialLinks.map((item)=>{
                                     return(
-                                        <a href={item.url}><i className={"fab fa-" + item.name.toLowerCase()} aria-hidden="true"></i></a>
+                                        <a key={item.url} href={item.url}><i className={"fab fa-" + item.name.toLowerCase()} aria-hidden="true"></i></a>
                                     )
                                 })
                             }

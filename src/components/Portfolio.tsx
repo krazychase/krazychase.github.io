@@ -21,7 +21,7 @@ export default class Portfolio extends Component<PortfolioProps> {
             {
                 resumeData.portfolio && resumeData.portfolio.map((item, index)=>{
                     return(
-                        <div className="column folio-item">
+                        <div key={item.name} className="column folio-item">
                             <a href={"#modal-0" + (index + 1)} className="folio-item__thumb">
                                 <img src={item.imgurl}
                                     srcSet={item.imgurl + " 1x, " +
@@ -36,7 +36,7 @@ export default class Portfolio extends Component<PortfolioProps> {
         {
             resumeData.portfolio && resumeData.portfolio.map((item, index)=>{
                 return(
-                    <div id={"modal-0" + (index + 1)} hidden>
+                    <div key={item.name} id={"modal-0" + (index + 1)} hidden>
                         <div className="modal-popup">
                             <img src={item.imgurl} alt="" />
                 

@@ -19,7 +19,7 @@ export default class Resume extends Component<ResumeProps> {
                 {
                     resumeData.work && resumeData.work.map((item) => {
                         return(
-                            <div className="resume-block">
+                            <div key={`${item.CompanyName}-${item.specialization}`} className="resume-block">
                                 <div className="resume-block__header">
                                     <h4 className="h3">{item.CompanyName}</h4>
                                     <p className="resume-block__header-meta">
@@ -49,7 +49,7 @@ export default class Resume extends Component<ResumeProps> {
                 {
                     resumeData.education && resumeData.education.map((item)=>{
                         return(
-                            <div className="resume-block">
+                            <div key={`${item.UniversityName}-${item.specialization}`} className="resume-block">
 
                                 <div className="resume-block__header">
                                     <h4 className="h3">{item.UniversityName}</h4>
@@ -86,7 +86,7 @@ export default class Resume extends Component<ResumeProps> {
                         {
                             resumeData.skills && resumeData.skills.map((item) => {
                                 return(
-                                    <li>
+                                    <li key={item.skillname}>
                                     <div className={"progress percent" + item.level}></div>
                                     <strong>{item.skillname}</strong>
                                     </li>
