@@ -24,7 +24,7 @@ export default class Testimonials extends Component<TestimonialsProps> {
                         {
                           resumeData.testimonials && resumeData.testimonials.map((item)=>{
                             return(
-                              <div className="testimonial-slider__slide swiper-slide">
+                              <div key={`${item.name}-${item.title}`} className="testimonial-slider__slide swiper-slide">
                                 <div className="testimonial-slider__author">
                                     <img src="images/avatars/user-02.jpg" alt="" className="testimonial-slider__avatar"></img>
                                     <cite className="testimonial-slider__cite">
