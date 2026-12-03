@@ -24,9 +24,11 @@ This will build the project and deploy it to the `gh-pages` branch.
 
 ## Automatic dependency updates
 
-Dependabot checks npm and GitHub Actions weekly. Its PRs, including major updates,
+Dependabot checks npm and GitHub Actions weekly. Its patch and minor update PRs
 are squash-merged after successful type-checking, build, and tests, then deployment is explicitly triggered
 using `GITHUB_TOKEN`. No additional secrets are needed.
+Major updates and updates without a recognized patch/minor classification require
+manual review and merging.
 
 Enable squash merging and Dependabot security updates in repository settings.
 

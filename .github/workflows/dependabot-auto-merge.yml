@@ -38,6 +38,34 @@ jobs:
               core.info('Skipping PR: not an eligible Dependabot update at the tested commit.');
               return;
             }
+            const { data: commits } = await github.rest.pulls.listCommits({
+              ...context.repo,
+              pull_number: pr.number,
+              per_page: 100
+            });
+            if (commits.length !== 1 ||
+                commits[0].sha !== run.head_sha ||
+                commits[0].author?.login !== 'dependabot[bot]' ||
+                !commits[0].commit.verification?.verified) {
+              core.info('Skipping PR: requires a single verified Dependabot commit.');
+              return;
+            }
+            const message = commits[0].commit.message;
+            const metadata = message.match(
+              /^---\r?\n([\s\S]*?)^\.\.\.\s*$/m
+            )?.[1];
+            const updateTypes = metadata
+              ? [...metadata.matchAll(/^\s+update-type:\s*(\S+)\s*$/gm)]
+                  .map(match => match[1])
+              : [];
+            if (updateTypes.length === 0 ||
+                updateTypes.some(type => ![
+                  'version-update:semver-patch',
+                  'version-update:semver-minor'
+                ].includes(type))) {
+              core.info('Skipping PR: major or unclassified updates require manual review.');
+              return;
+            }
             const { data: result } = await github.rest.pulls.merge({
               ...context.repo,
               pull_number: pr.number,
