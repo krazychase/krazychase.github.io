@@ -4326,7 +4326,6 @@ input[type="button"].btn--primary:focus {
 .testimonial-slider__avatar {
     width: var(--vspace-2);
     height: var(--vspace-2);
-    border-radius: 100%;
     outline: none;
     position: absolute;
     top: 0;
