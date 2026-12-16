@@ -8,7 +8,7 @@ export interface WorkExperience {
   specialization: string;
   MonthOfLeaving: string;
   YearOfLeaving: string;
-  Achievements: string;
+  Achievements: string[];
 }
 
 export interface Education {
@@ -78,28 +78,49 @@ const resumeData: ResumeData = {
         "specialization":"Cloud Solutions Engineer",
         "MonthOfLeaving":"Current",
         "YearOfLeaving":"",
-        "Achievements":"Architect, develop, and deploy cloud solutions leveraging Microsoft Azure services. Design and implement secure, scalable, and efficient cloud solutions to meet client needs. Collaborate with cross-functional teams to ensure seamless integration of cloud solutions into existing systems. Provide technical guidance and support to clients, ensuring successful adoption and utilization of cloud technologies. Stay updated with the latest industry trends and best practices in cloud computing to continuously improve service offerings."
+        "Achievements":[
+          "Architect, develop, and deploy cloud solutions leveraging Microsoft Azure services.",
+          "Design and implement secure, scalable, and efficient cloud solutions to meet client needs.",
+          "Collaborate with cross-functional teams to ensure seamless integration of cloud solutions into existing systems.",
+          "Provide technical guidance and support to clients, ensuring successful adoption and utilization of cloud technologies.",
+          "Stay updated with the latest industry trends and best practices in cloud computing to continuously improve service offerings."
+        ]
       },
       {
         "CompanyName":"Davey Japan Co., LTD",
         "specialization":"System Engineer",
         "MonthOfLeaving":"December",
         "YearOfLeaving":"2024",
-        "Achievements":"Architected, deployed, and maintained website infrastructure utilizing AWS services, including EC2, S3, RDS, and CloudFront, to ensure high availability. Administered and optimized Microsoft 365 tenant through MS Admin Center, Entra, and Exchange, to enhance organizational productivity and security. Contributed to full-stack software development, collaborating on both front and backend projects using Angular, TypeScript, Ruby on Rails, and PostgreSQL. Assisted project management for an overseas development team through GitHub and Asana, facilitating seamless collaboration, version control, and on-time project delivery."
+        "Achievements":[
+          "Architected, deployed, and maintained website infrastructure utilizing AWS services, including EC2, S3, RDS, and CloudFront, to ensure high availability.",
+          "Administered and optimized Microsoft 365 tenant through MS Admin Center, Entra, and Exchange, to enhance organizational productivity and security.",
+          "Contributed to full-stack software development, collaborating on both front and backend projects using Angular, TypeScript, Ruby on Rails, and PostgreSQL.",
+          "Assisted project management for an overseas development team through GitHub and Asana, facilitating seamless collaboration, version control, and on-time project delivery."
+        ]
       },
       {
         "CompanyName":"Walker Products Inc.",
         "specialization":"Software Engineer",
         "MonthOfLeaving":"September",
         "YearOfLeaving":"2023",
-        "Achievements":"Designed, developed, and maintained automotive testing software from the ground up, using Python, C++, and SQL, ensuring accuracy and reliability for critical testing processes. Engineered compact, secure code for microcontrollers in C/C++, optimizing performance and resource efficiency. Integrated and deployed software components into hardware test systems using Git, enabling streamlined testing and version control. Developed specifications and assessed operational feasibility of hardware solutions, aligning technical design with functional requirements. Oversaw the operation and maintenance of 3D printers and associated software, reducing prototyping cost and increasing precision. Fostered cross-functional collaboration with engineering and production teams to meet project milestones and achieve unified goals"
+        "Achievements":[
+          "Designed, developed, and maintained automotive testing software from the ground up, using Python, C++, and SQL, ensuring accuracy and reliability for critical testing processes.",
+          "Engineered compact, secure code for microcontrollers in C/C++, optimizing performance and resource efficiency.",
+          "Integrated and deployed software components into hardware test systems using Git, enabling streamlined testing and version control.",
+          "Developed specifications and assessed operational feasibility of hardware solutions, aligning technical design with functional requirements.",
+          "Oversaw the operation and maintenance of 3D printers and associated software, reducing prototyping cost and increasing precision.",
+          "Fostered cross-functional collaboration with engineering and production teams to meet project milestones and achieve unified goals"
+        ]
       },
       {
         "CompanyName":"NASA Colorado Space Grant Consortium",
         "specialization":"Intern",
         "MonthOfLeaving":"July",
         "YearOfLeaving":"2019",
-        "Achievements":"Build and maintain rapid prototyping machines such as 3D printers, CNC machines, and CO2 laser cutters. Assist in development of JavaScript program to interact with hardware."
+        "Achievements":[
+          "Build and maintain rapid prototyping machines such as 3D printers, CNC machines, and CO2 laser cutters.",
+          "Assist in development of JavaScript program to interact with hardware."
+        ]
       }
     ],
     "education":[

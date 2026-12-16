@@ -28,3 +28,16 @@ test('renders the portfolio without React warnings and loads theme scripts once 
   ]);
   expect(Array.from(scripts, script => script.async)).toEqual([false, false]);
 });
+
+test('renders work achievements as bullet points', () => {
+  render(<App />);
+
+  const firstAchievement = screen.getByText(resumeData.work[0].Achievements[0]);
+  const achievementsList = firstAchievement.closest('ul');
+
+  expect(achievementsList).not.toBeNull();
+  expect(achievementsList).toContainElement(firstAchievement.closest('li'));
+  expect(achievementsList).toHaveTextContent(
+    resumeData.work[0].Achievements.join('')
+  );
+});

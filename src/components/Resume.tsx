@@ -30,9 +30,11 @@ export default class Resume extends Component<ResumeProps> {
                                     </p>
                                 </div>
 
-                                <p>
-                                    {item.Achievements}
-                                </p>
+                                <ul>
+                                    {item.Achievements.map((achievement) => (
+                                        <li key={achievement}>{achievement}</li>
+                                    ))}
+                                </ul>
 
                             </div>
                          )
