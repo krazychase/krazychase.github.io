@@ -49,8 +49,9 @@ test('renders certifications in the scrollable slider with certificate links', (
   expect(screen.getByRole('heading', { name: 'Certifications' })).toBeInTheDocument();
 
   for (const certification of resumeData.certifications) {
-    expect(screen.getByText(certification.name)).toBeInTheDocument();
-    expect(screen.getByText(certification.company)).toBeInTheDocument();
+    const name = screen.getByText(certification.name);
+    expect(name).toBeInTheDocument();
+    expect(name.closest('.testimonial-slider__author')).toHaveTextContent(certification.company);
     expect(
       screen.getByRole('link', { name: `View ${certification.name} certificate` })
     ).toHaveAttribute('href', certification.link);
