@@ -32,10 +32,11 @@ export interface PortfolioItem {
   link: string;
 }
 
-export interface Testimonial {
+export interface Certification {
   name: string;
-  title: string;
-  description: string;
+  company: string;
+  link: string;
+  icon?: string;
 }
 
 export interface ResumeData {
@@ -51,7 +52,7 @@ export interface ResumeData {
   skillsDescription: string;
   skills: Skill[];
   portfolio: PortfolioItem[];
-  testimonials: Testimonial[];
+  certifications: Certification[];
   contactUsMessage: string;
 }
 
@@ -189,16 +190,18 @@ const resumeData: ResumeData = {
         "link":"https://github.com/krazychase/SchoolStuff/tree/master/AI/iris"
       }
     ],
-    "testimonials":[
+    "certifications":[
       {
-        "name":"Some technical guy",
-        "title":"Tech place",
-        "description":"This is a sample testimonial"
+        "name":"Certification Name 1",
+        "company":"Company Name 1",
+        "link":"https://example.com/certificate-1",
+        "icon":""
       },
       {
-        "name":"Some technical guy",
-        "title":"Tech place",
-        "description":"This is a sample testimonial"
+        "name":"Certification Name 2",
+        "company":"Company Name 2",
+        "link":"https://example.com/certificate-2",
+        "icon":""
       }
     ],
     "contactUsMessage":"Have a new project / opportunity in mind? Reach out and let's discuss it! Let's turn that idea into something awesome :)"
