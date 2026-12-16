@@ -32,10 +32,11 @@ export interface PortfolioItem {
   link: string;
 }
 
-export interface Testimonial {
+export interface Certification {
   name: string;
-  title: string;
-  description: string;
+  company: string;
+  link: string;
+  icon?: string;
 }
 
 export interface ResumeData {
@@ -51,7 +52,7 @@ export interface ResumeData {
   skillsDescription: string;
   skills: Skill[];
   portfolio: PortfolioItem[];
-  testimonials: Testimonial[];
+  certifications: Certification[];
   contactUsMessage: string;
 }
 
@@ -189,16 +190,42 @@ const resumeData: ResumeData = {
         "link":"https://github.com/krazychase/SchoolStuff/tree/master/AI/iris"
       }
     ],
-    "testimonials":[
+    "certifications":[
       {
-        "name":"Some technical guy",
-        "title":"Tech place",
-        "description":"This is a sample testimonial"
+        "name":"Azure Solutions Architect Expert",
+        "company":"Microsoft",
+        "link":"https://learn.microsoft.com/credentials/certifications/azure-solutions-architect/",
+        "icon":"images/certs/microsoft-certified-expert-badge.svg"
       },
       {
-        "name":"Some technical guy",
-        "title":"Tech place",
-        "description":"This is a sample testimonial"
+        "name":"Fabric Data Engineer Associate",
+        "company":"Microsoft",
+        "link":"https://learn.microsoft.com/credentials/certifications/fabric-data-engineer-associate",
+        "icon":"images/certs/microsoft-certified-associate-badge.svg"
+      },
+      {
+        "name":"Agentic AI Developer",
+        "company":"GitHub",
+        "link":"https://learn.microsoft.com/credentials/certifications/agentic-ai-developer",
+        "icon":"images/certs/github-agentic-ai-developer.svg"
+      },
+      {
+        "name":"Azure Administrator Associate",
+        "company":"Microsoft",
+        "link":"https://learn.microsoft.com/credentials/certifications/azure-administrator/",
+        "icon":"images/certs/microsoft-certified-associate-badge.svg"
+      },
+      {
+        "name":"GitHub Foundations",
+        "company":"GitHub",
+        "link":"https://learn.microsoft.com/credentials/certifications/github-foundations",
+        "icon":"images/certs/github-foundations.svg"
+      },
+      {
+        "name":"Azure Fundamentals",
+        "company":"Microsoft",
+        "link":"https://learn.microsoft.com/credentials/certifications/azure-fundamentals/",
+        "icon":"images/certs/microsoft-certified-fundamentals-badge.svg"
       }
     ],
     "contactUsMessage":"Have a new project / opportunity in mind? Reach out and let's discuss it! Let's turn that idea into something awesome :)"
