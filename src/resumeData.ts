@@ -192,16 +192,40 @@ const resumeData: ResumeData = {
     ],
     "certifications":[
       {
-        "name":"Certification Name 1",
-        "company":"Company Name 1",
-        "link":"https://example.com/certificate-1",
-        "icon":""
+        "name":"Azure Solutions Architect Expert",
+        "company":"Microsoft",
+        "link":"https://learn.microsoft.com/credentials/certifications/azure-solutions-architect/",
+        "icon":"images/certs/microsoft-certified-expert-badge.svg"
       },
       {
-        "name":"Certification Name 2",
-        "company":"Company Name 2",
-        "link":"https://example.com/certificate-2",
-        "icon":""
+        "name":"Fabric Data Engineer Associate",
+        "company":"Microsoft",
+        "link":"https://learn.microsoft.com/credentials/certifications/fabric-data-engineer-associate",
+        "icon":"images/certs/microsoft-certified-associate-badge.svg"
+      },
+      {
+        "name":"Agentic AI Developer",
+        "company":"GitHub",
+        "link":"https://learn.microsoft.com/credentials/certifications/agentic-ai-developer",
+        "icon":"images/certs/github-agentic-ai-developer.svg"
+      },
+      {
+        "name":"Azure Administrator Associate",
+        "company":"Microsoft",
+        "link":"https://learn.microsoft.com/credentials/certifications/azure-administrator/",
+        "icon":"images/certs/microsoft-certified-associate-badge.svg"
+      },
+      {
+        "name":"GitHub Foundations",
+        "company":"GitHub",
+        "link":"https://learn.microsoft.com/credentials/certifications/github-foundations",
+        "icon":"images/certs/github-foundations.svg"
+      },
+      {
+        "name":"Azure Fundamentals",
+        "company":"Microsoft",
+        "link":"https://learn.microsoft.com/credentials/certifications/azure-fundamentals/",
+        "icon":"images/certs/microsoft-certified-fundamentals-badge.svg"
       }
     ],
     "contactUsMessage":"Have a new project / opportunity in mind? Reach out and let's discuss it! Let's turn that idea into something awesome :)"
