@@ -34,7 +34,7 @@ Enable squash merging and Dependabot security updates in repository settings.
 
 ## Development
 
-Use Node.js 22.22.2 or newer on the Node 22 release line.
+Use Node.js 26.
 
 ```bash
 # Install dependencies
